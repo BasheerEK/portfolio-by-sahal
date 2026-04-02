@@ -50,9 +50,9 @@ html.light {
   --color-text-primary: #1a1520;
   --color-text-secondary: #5e5768;
   --color-text-muted: #95909c;
-  --color-accent: #5227FF; /* Deep Violet */
+  --color-accent: #5227FF;
   --color-accent-hover: #3E1DCC;
-  --color-accent-rose: #B19EEF; /* Lavender */
+  --color-accent-rose: #B19EEF;
   --color-accent-subtle: rgba(82, 39, 255, 0.08);
   --color-accent-border: rgba(82, 39, 255, 0.25);
   --color-border: rgba(26, 21, 32, 0.06);
