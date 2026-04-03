@@ -55,11 +55,11 @@ export function Education() {
                   <GraduationCap className="w-6 h-6 text-[var(--color-text-primary)] group-hover:text-[var(--color-accent-rose)] transition-colors" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-4">
+                  <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                     <h3 className="font-serif text-xl md:text-2xl font-bold text-[var(--color-text-primary)]">
                       {edu.degree}
                     </h3>
-                    <div className="flex items-center gap-3 shrink-0">
+                    <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 shrink-0">
                       <span className="text-sm font-medium font-serif text-[var(--color-text-muted)] bg-[var(--color-glass)] px-3 py-1 rounded-full border border-[var(--color-glass-border)]">
                         {edu.period}
                       </span>

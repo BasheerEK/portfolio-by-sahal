@@ -7,7 +7,7 @@ const marqueeItems = [
 
 export function Marquee() {
   return (
-    <div className="relative flex overflow-hidden p-2 [--gap:1rem] [gap:var(--gap)] flex-row border-y border-[var(--color-border)] bg-[var(--color-bg-secondary)]/50 backdrop-blur-sm py-5 md:py-8 -rotate-2 scale-105 my-16 z-20 shadow-2xl">
+    <div className="relative z-20 my-12 flex scale-[1.01] flex-row overflow-hidden border-y border-[var(--color-border)] bg-[var(--color-bg-secondary)]/50 p-2 py-4 shadow-2xl backdrop-blur-sm [--gap:0.9rem] [gap:var(--gap)] -rotate-1 sm:my-14 sm:py-5 md:my-16 md:scale-[1.03] md:py-6 md:[--gap:1rem] lg:-rotate-2 lg:py-8">
       {/* Decorative gradient lines on marquee edges */}
       <div className="absolute inset-0 pointer-events-none border-t border-[var(--color-accent)]/20" />
       <div className="absolute inset-0 pointer-events-none border-b border-[var(--color-accent-rose)]/20" />
@@ -16,11 +16,11 @@ export function Marquee() {
       {Array(4).fill(0).map((_, i) => (
         <div key={i} className="flex shrink-0 justify-around [gap:var(--gap)] animate-marquee flex-row">
            {marqueeItems.map((item, index) => (
-              <div key={index} className="flex items-center mx-4 md:mx-6 group">
-                <span className="text-xl md:text-3xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-text-primary)] to-[var(--color-text-secondary)] uppercase tracking-wider group-hover:from-[var(--color-accent)] group-hover:to-[var(--color-accent-rose)] transition-all duration-500">
+              <div key={index} className="group mx-3 flex items-center sm:mx-4 md:mx-6">
+                <span className="bg-gradient-to-r from-[var(--color-text-primary)] to-[var(--color-text-secondary)] bg-clip-text font-serif text-lg font-bold uppercase tracking-[0.14em] text-transparent transition-all duration-500 group-hover:from-[var(--color-accent)] group-hover:to-[var(--color-accent-rose)] sm:text-xl md:text-2xl lg:text-3xl">
                   {item}
                 </span>
-                <Sparkles className="w-6 h-6 ml-8 md:ml-12 text-[var(--color-accent)] animate-pulse" />
+                <Sparkles className="ml-5 h-4 w-4 animate-pulse text-[var(--color-accent)] sm:ml-7 sm:h-5 sm:w-5 md:ml-10 md:h-6 md:w-6" />
               </div>
            ))}
         </div>

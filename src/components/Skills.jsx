@@ -72,12 +72,12 @@ export function Skills() {
           className={`reveal rounded-[2.4rem] border border-[var(--color-glass-border)] bg-[linear-gradient(165deg,color-mix(in_srgb,var(--color-bg-card)_88%,white_6%),color-mix(in_srgb,var(--color-bg-secondary)_94%,transparent))] p-8 shadow-[0_30px_90px_rgba(0,0,0,0.2)] backdrop-blur-xl md:p-10 lg:p-12 ${isVisible ? 'visible' : ''}`}
           style={{ transitionDelay: '120ms' }}
         >
-          <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+          <div className="grid gap-10 xl:grid-cols-[0.95fr_1.05fr] xl:items-center">
             <div className="flex h-full flex-col justify-center">
               <p className="text-sm uppercase tracking-[0.24em] text-[var(--color-text-muted)]">
                 Core stack
               </p>
-              <h3 className="mt-5 font-serif text-4xl font-bold leading-[1.02] tracking-tight text-[var(--color-text-primary)] sm:text-5xl lg:text-[4.3rem]">
+              <h3 className="mt-5 font-serif text-3xl font-bold leading-[1.02] tracking-tight text-[var(--color-text-primary)] sm:text-4xl md:text-5xl lg:text-[4rem] xl:text-[4.3rem]">
                 A toolkit built for
                 <span className="block bg-gradient-to-r from-[var(--color-accent)] via-[var(--color-accent-rose)] to-[var(--color-text-primary)] bg-clip-text text-transparent">
                   clarity, speed, and visual depth.
@@ -87,11 +87,11 @@ export function Skills() {
                 I work across both product and presentation, combining engineering tools with design software so the final result feels cohesive rather than assembled.
               </p>
 
-              <div className="mt-10 flex flex-wrap gap-3">
+              <div className="mt-8 flex flex-wrap gap-2.5 sm:mt-10 sm:gap-3">
                 {tools.map((tool) => (
                   <span
                     key={tool}
-                    className="rounded-full border border-[var(--color-glass-border)] bg-[var(--color-glass)] px-4 py-2 text-sm font-medium text-[var(--color-text-primary)]"
+                    className="rounded-full border border-[var(--color-glass-border)] bg-[var(--color-glass)] px-3.5 py-2 text-xs font-medium text-[var(--color-text-primary)] sm:px-4 sm:text-sm"
                   >
                     {tool}
                   </span>
@@ -99,7 +99,7 @@ export function Skills() {
               </div>
             </div>
 
-            <div className="grid gap-8 md:grid-cols-2">
+            <div className="grid gap-8 sm:grid-cols-2">
               <div className="flex h-full flex-col justify-center">
                 <h4 className="font-serif text-2xl font-bold text-[var(--color-text-primary)]">Development</h4>
                 <div className="mt-6 space-y-6">

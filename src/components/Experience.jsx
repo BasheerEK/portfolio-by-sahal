@@ -49,7 +49,7 @@ export function Experience() {
           />
         </div>
 
-        <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-stretch">
+        <div className="grid gap-8 xl:grid-cols-[0.85fr_1.15fr] xl:items-stretch">
           <InteractiveCard
             className={`reveal flex h-full flex-col justify-center rounded-[2.3rem] border border-[var(--color-glass-border)] bg-[linear-gradient(160deg,color-mix(in_srgb,var(--color-bg-card)_88%,white_6%),color-mix(in_srgb,var(--color-bg-secondary)_94%,transparent))] p-8 shadow-[0_30px_90px_rgba(0,0,0,0.2)] backdrop-blur-xl md:p-10 ${isVisible ? 'visible' : ''}`}
             style={{ transitionDelay: '120ms' }}
@@ -57,7 +57,7 @@ export function Experience() {
             <p className="text-sm uppercase tracking-[0.24em] text-[var(--color-text-muted)]">
               Work and growth
             </p>
-            <h3 className="mt-5 font-serif text-4xl font-bold leading-[1.02] tracking-tight text-[var(--color-text-primary)] sm:text-5xl lg:text-[4rem]">
+            <h3 className="mt-5 font-serif text-3xl font-bold leading-[1.02] tracking-tight text-[var(--color-text-primary)] sm:text-4xl md:text-5xl lg:text-[3.6rem] xl:text-[4rem]">
               Experience shaped by
               <span className="block bg-gradient-to-r from-[var(--color-accent)] via-[var(--color-accent-rose)] to-[var(--color-text-primary)] bg-clip-text text-transparent">
                 building and refining.
@@ -76,14 +76,14 @@ export function Experience() {
                 className={`reveal rounded-[2rem] border border-[var(--color-glass-border)] bg-[linear-gradient(180deg,color-mix(in_srgb,var(--color-bg-card)_88%,white_5%),color-mix(in_srgb,var(--color-bg-secondary)_94%,transparent))] p-7 shadow-[0_24px_70px_rgba(0,0,0,0.18)] backdrop-blur-xl md:p-8 ${isVisible ? 'visible' : ''}`}
                 style={{ transitionDelay: `${220 + index * 140}ms` }}
               >
-                <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
+                <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
                   <div className="max-w-2xl">
                     <div className="flex items-start gap-4">
                       <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[var(--color-glass)] text-[var(--color-accent)]">
                         <Briefcase className="h-5 w-5" />
                       </div>
-                      <div>
-                        <h3 className="font-serif text-2xl font-bold leading-tight text-[var(--color-text-primary)]">
+                      <div className="min-w-0">
+                        <h3 className="font-serif text-xl font-bold leading-tight text-[var(--color-text-primary)] sm:text-2xl">
                           {exp.role}
                         </h3>
                         <div className="mt-3 flex flex-wrap gap-4 text-sm text-[var(--color-text-secondary)]">

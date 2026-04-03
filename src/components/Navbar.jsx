@@ -36,31 +36,31 @@ export function Navbar() {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-[cubic-bezier(0.2,0.8,0.2,1)] ${
           scrolled
-            ? 'py-4'
-            : 'py-6'
+            ? 'py-3 sm:py-4'
+            : 'py-4 sm:py-6'
         }`}
       >
         <div 
-          className={`max-w-6xl mx-auto px-5 sm:px-8 flex items-center justify-between transition-all duration-500 ${
+          className={`mx-auto flex w-full max-w-[1400px] items-center justify-between px-4 sm:px-8 lg:px-10 transition-all duration-500 ${
             scrolled ? 'bg-[var(--color-bg-card)]/80 backdrop-blur-xl border border-[var(--color-border)] rounded-2xl shadow-[0_4px_30px_rgba(0,0,0,0.1)]' : 'bg-transparent border-transparent'
           }`}
-          style={scrolled ? { padding: '0.75rem 1.5rem' } : {}}
+          style={scrolled ? { padding: '0.75rem 1rem' } : {}}
         >
           {/* Logo */}
           <a href="#" className="group flex items-center gap-1.5">
-            <span className="font-serif text-xl font-bold tracking-tight text-[var(--color-text-primary)] transition-colors">
+            <span className="font-serif text-lg font-bold tracking-tight text-[var(--color-text-primary)] transition-colors sm:text-xl">
               Basheer
             </span>
             <span className="text-[var(--color-accent)] font-serif text-2xl leading-none font-bold">.</span>
           </a>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-1.5 absolute left-1/2 -translate-x-1/2">
+          <div className="hidden lg:flex items-center gap-1 absolute left-1/2 -translate-x-1/2">
             {navLinks.map(link => (
               <a
                 key={link.href}
                 href={link.href}
-                className="relative px-3 py-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors duration-300 group"
+                className="relative px-2.5 py-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors duration-300 group xl:px-3"
               >
                 <span>{link.label}</span>
                 <span className="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-[var(--color-accent)] to-[var(--color-accent-rose)] -translate-x-1/2 transition-all duration-300 ease-out group-hover:w-full opacity-0 group-hover:opacity-100 rounded-full"></span>
@@ -83,7 +83,7 @@ export function Navbar() {
 
             <button
               onClick={() => setMobileOpen(true)}
-              className="md:hidden p-2.5 rounded-xl text-[var(--color-text-secondary)] hover:text-[var(--color-accent)] bg-[var(--color-bg-primary)] border border-[var(--color-border)] hover:border-[var(--color-accent-border)] transition-colors"
+              className="lg:hidden p-2.5 rounded-xl text-[var(--color-text-secondary)] hover:text-[var(--color-accent)] bg-[var(--color-bg-primary)] border border-[var(--color-border)] hover:border-[var(--color-accent-border)] transition-colors"
               aria-label="Open menu"
             >
               <Menu className="w-4 h-4" />
@@ -94,7 +94,7 @@ export function Navbar() {
 
       {/* Mobile Menu Overlay */}
       <div
-        className={`fixed inset-0 z-[60] transition-all duration-500 md:hidden ${
+        className={`fixed inset-0 z-[60] transition-all duration-500 lg:hidden ${
           mobileOpen ? 'visible' : 'invisible'
         }`}
       >
@@ -105,7 +105,7 @@ export function Navbar() {
           onClick={() => setMobileOpen(false)}
         />
         <div
-          className={`absolute right-4 top-4 bottom-4 w-64 bg-[var(--color-bg-secondary)] border border-[var(--color-border)] rounded-3xl shadow-2xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+          className={`absolute right-3 top-3 bottom-3 w-[min(20rem,calc(100vw-1.5rem))] bg-[var(--color-bg-secondary)] border border-[var(--color-border)] rounded-3xl shadow-2xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
             mobileOpen ? 'translate-x-0' : 'translate-x-[calc(100%+2rem)]'
           } overflow-hidden`}
         >

@@ -49,7 +49,7 @@ export function About() {
           />
         </div>
 
-        <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-stretch">
+        <div className="grid gap-8 xl:grid-cols-[1.2fr_0.8fr] xl:items-stretch">
           <InteractiveCard
             className={`reveal flex h-full flex-col justify-center rounded-[2.4rem] border border-[var(--color-glass-border)] bg-[linear-gradient(160deg,color-mix(in_srgb,var(--color-bg-card)_88%,white_6%),color-mix(in_srgb,var(--color-bg-secondary)_94%,transparent))] p-8 shadow-[0_30px_90px_rgba(0,0,0,0.2)] backdrop-blur-xl md:p-10 lg:p-12 ${isVisible ? 'visible' : ''}`}
             style={{ transitionDelay: '120ms' }}
@@ -57,7 +57,7 @@ export function About() {
             <p className="text-sm uppercase tracking-[0.24em] text-[var(--color-text-muted)]">
               Design-led development
             </p>
-            <h3 className="mt-5 max-w-3xl font-serif text-4xl font-bold leading-[1.02] tracking-tight text-[var(--color-text-primary)] sm:text-5xl lg:text-[4.5rem]">
+            <h3 className="mt-5 max-w-3xl font-serif text-3xl font-bold leading-[1.02] tracking-tight text-[var(--color-text-primary)] sm:text-4xl md:text-5xl lg:text-[4rem] xl:text-[4.5rem]">
               I build digital experiences that feel
               <span className="block bg-gradient-to-r from-[var(--color-accent)] via-[var(--color-accent-rose)] to-[var(--color-text-primary)] bg-clip-text text-transparent">
                 cinematic, clear, and considered.
@@ -104,8 +104,8 @@ export function About() {
                     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[var(--color-glass)] text-[var(--color-accent)]">
                       <RoleIcon className="h-5 w-5" />
                     </div>
-                    <div>
-                      <h4 className="font-serif text-2xl font-bold text-[var(--color-text-primary)]">
+                    <div className="min-w-0">
+                      <h4 className="font-serif text-xl font-bold text-[var(--color-text-primary)] sm:text-2xl">
                         {role.title}
                       </h4>
                       <p className="mt-2 text-sm leading-relaxed text-[var(--color-text-secondary)] md:text-base">

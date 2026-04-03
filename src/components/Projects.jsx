@@ -47,7 +47,7 @@ export function Projects() {
           />
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => {
             const ProjectIcon = project.icon
 
@@ -66,7 +66,7 @@ export function Projects() {
                 </div>
 
                 <div className="mt-6">
-                  <h3 className="font-serif text-3xl font-bold leading-[1.05] tracking-tight text-[var(--color-text-primary)]">
+                  <h3 className="font-serif text-2xl font-bold leading-[1.05] tracking-tight text-[var(--color-text-primary)] sm:text-3xl">
                     {project.title}
                   </h3>
                   <p className="mt-4 text-sm leading-relaxed text-[var(--color-text-secondary)] md:text-base">
