@@ -7,8 +7,8 @@ const links = [
   {
     icon: Mail,
     label: 'Email',
-    href: 'mailto:basheerek06@gmail.com',
-    display: 'basheerek06@gmail.com',
+    href: 'https://mail.google.com/mail/?view=cm&fs=1&to=mhdbasheerek05@gmail.com',
+    display: 'mhdbasheerek05@gmail.com',
     note: 'Best for project discussions, freelance work, and direct collaboration.',
   },
   {
@@ -87,11 +87,13 @@ export function Contact() {
                   Primary contact
                 </p>
                 <a
-                  href="mailto:basheerek06@gmail.com"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=mhdbasheerek05@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center gap-3 rounded-full border border-[var(--color-glass-border)] bg-[var(--color-glass)] px-5 py-3 text-sm font-medium text-[var(--color-text-primary)] transition-colors duration-300 hover:border-[var(--color-accent-border)] hover:text-[var(--color-accent)]"
                 >
                   <Send className="h-4 w-4" />
-                  basheerek06@gmail.com
+                  mhdbasheerek05@gmail.com
                 </a>
               </div>
 
